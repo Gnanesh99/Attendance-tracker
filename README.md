@@ -31,6 +31,8 @@ attendance-tracker/
 ├── requirements.txt
 ├── models/
 │   └── user.py          # User and Attendance models
+├── static/
+│   └── style.css
 ├── routes/
 │   ├── auth.py          # Register, login, logout
 │   └── attendance.py    # Dashboard, mark attendance
@@ -39,6 +41,7 @@ attendance-tracker/
     ├── login.html
     ├── register.html
     └── dashboard.html
+
 ```
 
 ## Getting Started
